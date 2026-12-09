@@ -1,7 +1,10 @@
 {
-  "version": "0.9.19",
-  "date": "2026-11-09",
+  "version": "0.9.20",
+  "date": "2026-12-09",
   "changes": {
+    "Une seule façon de nommer un format vidéo (0.9.20)": [
+      "Le format de sortie s'affichait « 1920×1080 p50 », la lettre de balayage détachée de la cadence. Il vient maintenant de la source unique `window.videoFormatLabel` (static/video_formats.js) : « 1080p50 »."
+    ],
     "Version minimale du cœur déclarée (0.9.19)": [
       "Le manifeste déclare `requires.core_min` = 0.9.14 : l'orchestrateur refuse de l'installer sur un cœur plus ancien et le dit. Valeur = le cœur avec lequel la version précédente a été faite. Rien ne change dans le conteneur : rien à redéployer."
     ],

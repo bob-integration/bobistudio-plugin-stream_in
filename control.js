@@ -428,7 +428,8 @@ window.MXLPlugins.stream_in = (function () {
 
     function outFormatText(s) {
         const scan = s.scan === 'i' ? 'i' : 'p';
-        return `<span class="out">${s.width}×${s.height} ${scan}${s.fps_cfg} ${esc(s.chroma)} ${s.bit_depth} bit</span>`;
+        // Source unique du libellé : « 1920×1080 p50 » (lettre détachée) devient « 1080p50 ».
+        return `<span class="out">${window.videoFormatLabel({ w: s.width, h: s.height, fps: s.fps_cfg, scan: scan })} ${esc(s.chroma)} ${s.bit_depth} bit</span>`;
     }
 
     function statsHtml(s) {
